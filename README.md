@@ -11,7 +11,7 @@ Wynn is a minimal Android home-screen widget that delivers one sophisticated Eng
 - **One word per day** —  generates a B2+ level vocabulary word with part of speech and definition.
 - **No app opening required** — WorkManager refreshes the widget automatically, even when the app is closed.
 - **Never repeats** — recently used words are fed back into the prompt so the model avoids them.
-- **Zero wasted API calls** — an idempotency check ensures Gemini runs at most once per calendar day.
+- **Zero wasted API calls** — an idempotency check ensures Gemini API runs at most once per calendar day.
 - **Designed to feel premium** 
 
 ---
@@ -19,29 +19,12 @@ Wynn is a minimal Android home-screen widget that delivers one sophisticated Eng
 ## 📥 Install
 
 Download the latest `wynn-release.apk` from the [Releases](../../releases) page.
-
-**Option A — ADB (fastest, no waits):**
-```bash
-adb install -r wynn-release.apk
-
-Option B — Direct install on phone:
-
-    Download the APK
-
-    Tap it, allow "Install from unknown sources" for your browser/file manager
-
-    If Android shows a developer-verification warning, follow the on-screen "advanced flow" — it imposes a one-time 24-hour delay
-
-Option C — Obtainium (auto-updates):
-Install Obtainium, add this repo's URL, and it will install and auto-update Wynn from Releases.
-
-
 🛠️ Tech Stack
 Layer	Technology
 Language	Kotlin
 App UI	Jetpack Compose + Material 3
 Widget UI	Jetpack Glance
-AI	Google Gemini (gemini-3.5-flash-lite)
+AI	Google Gemini 
 Persistence	SharedPreferences
 Background work	WorkManager
 Async	Kotlin Coroutines
