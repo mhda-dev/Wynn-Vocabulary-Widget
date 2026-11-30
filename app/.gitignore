@@ -1,0 +1,31 @@
+/build
+# --- Android Studio / Gradle ---
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# --- Keystore files (never commit these) ---
+*.jks
+*.keystore
+
+# --- Your secret keys ---
+/apikeys.properties
+**/apikeys.properties
+local.properties
+secrets.properties
+google-services.json
